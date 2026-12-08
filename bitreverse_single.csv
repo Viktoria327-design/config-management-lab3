@@ -1,0 +1,4 @@
+# Одиночный bitreverse: mem[303] = bitreverse(mem[10])
+load,10,15
+load,20,300
+bitreverse,10,3,20

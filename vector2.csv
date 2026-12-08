@@ -1,0 +1,24 @@
+# Пример 2: степени двойки
+# bitreverse поэлементно над вектором длины 10, результат — в новый вектор
+# исходный вектор: адреса 100..109; результат: адреса 200..209 (база в ячейке 50)
+load,50,200
+load,100,1
+load,101,2
+load,102,4
+load,103,8
+load,104,16
+load,105,32
+load,106,64
+load,107,128
+load,108,256
+load,109,512
+bitreverse,100,0,50
+bitreverse,101,1,50
+bitreverse,102,2,50
+bitreverse,103,3,50
+bitreverse,104,4,50
+bitreverse,105,5,50
+bitreverse,106,6,50
+bitreverse,107,7,50
+bitreverse,108,8,50
+bitreverse,109,9,50
